@@ -614,6 +614,31 @@ section { padding: 100px 24px; }
 
 .project-flow span.arrow { border: none; padding: 6px 0; color: var(--accent); }
 
+.compare { margin: 28px 0 8px; border-top: 1px solid rgba(255,255,255,0.14); }
+.cmp-row {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 20px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.cmp-head { font-family: 'DM Mono', monospace; font-size: 0.72rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); padding: 10px 0; }
+.cmp-k { font-weight: 600; color: #fff; }
+.cmp-w { color: rgba(255,255,255,0.55); }
+.cmp-p { color: #fff; }
+.outcomes-title { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.35rem; margin: 28px 0 12px; }
+.outcomes { list-style: none; display: grid; gap: 10px; margin-bottom: 20px; }
+.outcomes li { display: flex; gap: 10px; align-items: flex-start; color: rgba(255,255,255,0.88); font-size: 0.95rem; line-height: 1.5; }
+.outcomes svg { flex: none; margin-top: 3px; color: var(--accent); }
+
+@media (max-width: 640px) {
+  .cmp-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 14px; }
+  .cmp-head span:first-child { display: none; }
+  .cmp-k { grid-column: 1 / -1; }
+}
+
 /* Included */
 .includes-section {
   background: var(--card-bg);
@@ -1433,7 +1458,7 @@ footer a:hover { color: #fff; }
         <ul class="build-steps">
           <li><span class="wk">Week 4</span><span>Put AI in the loop: the right model for each step</span></li>
           <li><span class="wk">Week 5</span><span>Wire it into a workflow</span></li>
-          <li><span class="wk">Week 6</span><span>Agents and tool use</span></li>
+          <li><span class="wk">Week 6</span><span>Agents that look things up and act, with your approval</span></li>
           <li><span class="wk">Week 7</span><span>Ship it properly: Git, Docker and a CI pipeline</span></li>
           <li><span class="wk">Week 8</span><span>Run it like an engineer: logging, evaluations, cost and guardrails</span></li>
           <li><span class="wk">Week 9</span><span>Make it yours, and get ready to present it</span></li>
@@ -1449,16 +1474,34 @@ footer a:hover { color: #fff; }
 
     <div class="project-card">
       <div class="section-label">The project</div>
-      <h3>An AI service desk assistant</h3>
-      <p>It reads incoming tickets, sorts and prioritises them, drafts a first response and routes each one to the right place.</p>
-      <div class="project-flow" aria-label="How the assistant works: ticket in, classify, draft reply, route, monitor">
+      <h3>An AI service desk assistant, built properly</h3>
+      <p>The free workshop shows you it can be done. Over 12 weeks, you become the person who can build it, prove it works and put it to work.</p>
+      <div class="project-flow" aria-label="How the assistant works: ticket in, classify, look it up, draft or act, you approve, monitor">
         <span>Ticket in</span><span class="arrow" aria-hidden="true">→</span>
         <span>Classify</span><span class="arrow" aria-hidden="true">→</span>
-        <span>Draft reply</span><span class="arrow" aria-hidden="true">→</span>
-        <span>Route</span><span class="arrow" aria-hidden="true">→</span>
+        <span>Look it up</span><span class="arrow" aria-hidden="true">→</span>
+        <span>Draft or act</span><span class="arrow" aria-hidden="true">→</span>
+        <span>You approve</span><span class="arrow" aria-hidden="true">→</span>
         <span>Monitor</span>
       </div>
-      <p>You already know these tickets better than anyone. Now you build the thing that handles them. Everyone builds the same core, then makes it their own, and it's exactly the kind of automation IT teams are crying out for.</p>
+      <div class="compare" role="table" aria-label="The free workshop compared with the 12-week programme">
+        <div class="cmp-row cmp-head" role="row"><span role="columnheader"></span><span role="columnheader">Free workshop</span><span role="columnheader">The 12 weeks</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">Who builds it</span><span class="cmp-w" role="cell" data-label="Workshop">You assemble pieces I've made</span><span class="cmp-p" role="cell" data-label="12 weeks">You write it yourself, and tests check your work every week</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">The AI</span><span class="cmp-w" role="cell" data-label="Workshop">Sorts tickets and drafts a general reply</span><span class="cmp-p" role="cell" data-label="12 weeks">An agent that checks your knowledge base, known incidents and the user's kit, then drafts a reply citing its source, or takes an action once you approve</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">Where it runs</span><span class="cmp-w" role="cell" data-label="Workshop">A codespace that goes to sleep</span><span class="cmp-p" role="cell" data-label="12 weeks">Packaged with Docker, running on its own with your own keys, and tested every time you change it</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">How you know it works</span><span class="cmp-w" role="cell" data-label="Workshop">Twelve tickets, checked by eye</span><span class="cmp-p" role="cell" data-label="12 weeks">A score from your own test tickets, logs, a daily spending cap, and a check that hands anything it's unsure about to a person</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">Whose world</span><span class="cmp-w" role="cell" data-label="Workshop">A made-up company</span><span class="cmp-p" role="cell" data-label="12 weeks">Your team's categories, urgency, routing and tone (still with made-up data)</span></div>
+        <div class="cmp-row" role="row"><span class="cmp-k" role="rowheader">What you leave with</span><span class="cmp-w" role="cell" data-label="Workshop">A buzz on your phone</span><span class="cmp-p" role="cell" data-label="12 weeks">A portfolio project, a demo video and a proposal for your manager</span></div>
+      </div>
+      <h4 class="outcomes-title">By week 12 you'll have</h4>
+      <ul class="outcomes">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>An AI service desk assistant you built, tested and deployed, shaped to your team</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Service desk tools any AI assistant can use, published as an MCP server</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>A number you can quote: how often it gets tickets right, from your own evaluation</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>A README and a three-minute demo an employer can watch</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>A one-page proposal for your manager, and a demo day they're invited to</li>
+      </ul>
+      <p>You already know these tickets better than anyone. Now you build the thing that handles them, and it's exactly the kind of automation IT teams are crying out for.</p>
     </div>
   </div>
 </section>
@@ -1528,7 +1571,7 @@ footer a:hover { color: #fff; }
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>12 weekly live workshops, in a small group of six</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Step-by-step lessons, with hints and a check that shows exactly what's left</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fortnightly 1:1 coaching</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Your own AI service desk assistant, built and deployed</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>An AI assistant you built, tested and deployed, shaped to your team</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>A career roadmap, and a private community for your cohort</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Pay in full, or spread it over 3 payments with Klarna</li>
       </ul>

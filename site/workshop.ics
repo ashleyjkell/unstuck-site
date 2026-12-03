@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unstuck and Unstoppable//Workshop//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ai-triage-workshop-20270121@wastedwhereyouare
+DTSTAMP:20261107T150000Z
+DTSTART:20270121T190000Z
+DTEND:20270121T203000Z
+SUMMARY:Build an AI triage assistant in 90 minutes
+DESCRIPTION:Free live workshop with @wastedwhereyouare. Your joining link i
+ s in your confirmation email. Before you come: make a free GitHub account 
+ and put the free ntfy app on your phone.
+LOCATION:Online (Zoom)
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:The AI triage workshop starts in an hour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

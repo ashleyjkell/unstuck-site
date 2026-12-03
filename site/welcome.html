@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're in | Unstuck &amp; Unstoppable</title>
+<meta name="description" content="Your place on the Unstuck &amp; Unstoppable pilot cohort is confirmed. Here's what happens next.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --ink: #0f1923; --paper: #f8f6f1; --accent: #e85d26; --accent-dark: #c94d1e;
+  --blue: #1a3a5c; --muted: #5e6b7b; --border: #d4cfc6; --card-bg: #ffffff;
+}
+body { font-family: 'Outfit', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent-dark); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+mark { background: rgba(232,93,38,0.16); color: var(--ink); padding: 0 4px; border-radius: 3px; }
+
+.topbar { background: linear-gradient(165deg, var(--ink) 0%, #162a3e 60%, var(--blue) 100%); padding: 20px 16px; }
+.topbar-inner { max-width: 760px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: #fff; text-decoration: none; }
+.brand:hover { color: #fff; }
+
+.hero { background: linear-gradient(165deg, var(--ink) 0%, #162a3e 60%, var(--blue) 100%); color: #fff; padding: 40px 16px 64px; }
+.hero-inner { max-width: 760px; margin: 0 auto; }
+.label { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+h1 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(2.4rem, 6vw, 3.4rem); line-height: 1.1; margin-bottom: 16px; }
+.hero p { font-size: 1.12rem; font-weight: 300; color: rgba(255,255,255,0.85); max-width: 560px; }
+
+main { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+h2 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.6rem; line-height: 1.25; margin: 48px 0 14px; }
+p { margin-bottom: 14px; font-weight: 300; }
+strong { font-weight: 600; }
+
+.steps { list-style: none; margin: -32px 0 0; display: grid; gap: 14px; }
+.step { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px 20px 76px; position: relative; box-shadow: 0 1px 2px rgba(15,25,35,0.04); }
+.step-num { position: absolute; left: 22px; top: 20px; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 1rem; }
+.step h3 { font-size: 1.06rem; font-weight: 600; margin-bottom: 4px; }
+.step p { margin: 0; }
+.when { display: inline-block; font-size: 0.76rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-dark); background: rgba(232,93,38,0.1); padding: 2px 10px; border-radius: 100px; margin-bottom: 6px; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 8px 0 16px; }
+.fact { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+.fact .k { font-size: 0.78rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.fact .v { font-size: 1.02rem; font-weight: 500; }
+
+.promise { background: rgba(232,93,38,0.07); border: 1px solid rgba(232,93,38,0.3); border-radius: 12px; padding: 20px 22px; margin: 16px 0; }
+.promise p:last-child { margin-bottom: 0; }
+
+.homework { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 16px 0; font-size: 1.08rem; }
+
+footer { background: var(--ink); padding: 32px 16px; text-align: center; }
+footer p { font-size: 0.82rem; color: rgba(255,255,255,0.45); margin: 0; }
+footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+footer a:hover { color: #fff; }
+
+@media (max-width: 480px) {
+  .step { padding: 64px 18px 18px; }
+  .step-num { left: 18px; top: 18px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./">Unstuck &amp; Unstoppable</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="label">You're in</div>
+    <h1>Welcome to the pilot cohort</h1>
+    <p>Your payment has gone through and your place is confirmed. Thank you for going first. Here's what happens between now and week 1.</p>
+  </div>
+</section>
+
+<main>
+  <ol class="steps">
+    <li class="step">
+      <span class="step-num" aria-hidden="true">1</span>
+      <span class="when">Within one working day</span>
+      <h3>Check your inbox</h3>
+      <p>You'll get a confirmation email from me at <mark>[your email address]</mark>. If it's not there by the end of the next working day, check your spam folder, then just email me.</p>
+    </li>
+    <li class="step">
+      <span class="step-num" aria-hidden="true">2</span>
+      <span class="when">When you reply</span>
+      <h3>Send me your GitHub username</h3>
+      <p>Reply to that email with your GitHub username, so I can give you access to the programme. No account yet? Make a free one at <a href="https://github.com/signup" rel="noopener">github.com</a>. It takes two minutes, and it's the one thing you'll use every week.</p>
+    </li>
+    <li class="step">
+      <span class="step-num" aria-hidden="true">3</span>
+      <span class="when">About a week before we start</span>
+      <h3>Get set up, in about 30 minutes</h3>
+      <p>I'll send a short checklist: your own copy of the programme, a quick test that the AI is working, Zoom, and the cohort community. If anything doesn't work, I'll sort it with you before week 1.</p>
+    </li>
+  </ol>
+
+  <h2>The key details</h2>
+  <div class="facts">
+    <div class="fact"><div class="k">We start</div><div class="v">Monday 8 February 2027</div></div>
+    <div class="fact"><div class="k">Live workshops</div><div class="v">Thursdays, 19:00 to 20:30 UK time, on Zoom</div></div>
+    <div class="fact"><div class="k">Your 1:1s</div><div class="v">30 minutes, every other week</div></div>
+    <div class="fact"><div class="k">Each week</div><div class="v">2 to 3 hours of project work, at your own pace</div></div>
+  </div>
+
+  <h2>You're covered</h2>
+  <div class="promise">
+    <p><strong>The 3-week guarantee.</strong> Do the work for the first three weeks: come to the workshops (or watch the recordings) and hand in your project work each week. If it's not right for you, tell me before the week 4 workshop and I'll refund you in full.</p>
+    <p><strong>Your 14 days to change your mind.</strong> You can also cancel within 14 days of your place being confirmed, as the <a href="terms.html">terms</a> explain. If we start inside those 14 days, my confirmation email will ask you to agree to that first.</p>
+  </div>
+
+  <h2>One thing to think about</h2>
+  <p class="homework">What's one task in your work you'd love never to do by hand again?</p>
+  <p>No need to write anything down yet. Just notice it this week. We'll come back to it in week 1, and there's a good chance it ends up being the thing you automate first.</p>
+
+  <h2>Questions?</h2>
+  <p>Email me at <mark>[your email address]</mark>, any time. No question is too small, and I'd much rather hear it now than have you worry about it.</p>
+  <p>See you soon,<br>Ashley</p>
+</main>
+
+<footer>
+  <p>Unstuck &amp; Unstoppable © 2026 · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+</footer>
+
+</body>
+</html>

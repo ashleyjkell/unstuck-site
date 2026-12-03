@@ -1044,6 +1044,16 @@ section { padding: 100px 24px; }
 .notif strong { display: block; font-size: 0.8rem; font-weight: 600; line-height: 1.35; margin-bottom: 3px; }
 .notif p { font-size: 0.72rem; line-height: 1.4; color: rgba(255,255,255,0.8); }
 .notif.quiet { opacity: 0.55; }
+.notif-action {
+  display: block;
+  margin-top: 8px;
+  padding: 6px 0;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+}
 
 @keyframes buzz {
   0%, 8%, 100% { transform: translateX(0) rotate(0); }
@@ -1213,7 +1223,7 @@ footer a:hover { color: #fff; }
       <div>
         <div class="section-label">Free live workshop</div>
         <h2 class="section-title" id="workshop-title">Build an AI assistant<br>in 90 minutes.</h2>
-        <p class="section-desc">Not ready for 12 weeks? Start with one evening. You'll build an AI assistant that reads support tickets, decides what's urgent and buzzes your phone when something's on fire. It's a taste of the programme project, and no coding or AI experience is needed.</p>
+        <p class="section-desc">Not ready for 12 weeks? Start with one evening. You'll build an AI assistant that reads support tickets, decides what's urgent and buzzes your phone when something's on fire, with a drafted reply that only goes out when you tap Send. It's a taste of the programme project, and no coding or AI experience is needed.</p>
         <ul class="workshop-meta">
           <li data-workshop-day>Thursday 21 January</li>
           <li data-workshop-time>7pm UK time</li>
@@ -1233,6 +1243,7 @@ footer a:hover { color: #fff; }
           </div>
           <strong>URGENT: Finance printer is on fire</strong>
           <p>Hardware, floor 2. Smoke after a paper jam and staff have cleared the area. Reply drafted.</p>
+          <span class="notif-action">Send the reply</span>
         </div>
         <div class="notif quiet">
           <div class="notif-head">
@@ -1258,8 +1269,8 @@ footer a:hover { color: #fff; }
       </li>
       <li>
         <span class="step-num">03</span>
-        <h3>Notify</h3>
-        <p>Urgent tickets buzz your phone in seconds. Everything else waits quietly in a daily digest.</p>
+        <h3>Notify and approve</h3>
+        <p>Urgent tickets buzz your phone in seconds, with the AI's draft reply. It only goes out when you tap Send. Everything else waits in a daily digest.</p>
       </li>
     </ol>
 

@@ -9,6 +9,8 @@ The landing page and the pages it links to. Every push to `main` checks the site
 | `terms.html` | The terms |
 | `welcome.html` | The "You're in" page Stripe sends people to after paying (hidden from search engines) |
 | `workshop.ics` | The "add to calendar" file for the free workshop on 21 January |
+| `share.png` | The picture people see when the link is shared (LinkedIn, WhatsApp, Instagram). It names the 21 January workshop, so swap it after the workshop |
+| `favicon.png`, `apple-touch-icon.png` | The icon in browser tabs and on phone home screens |
 
 ## Making a change
 
@@ -32,6 +34,10 @@ Until a Kit form URL is filled in, that form tells people sign-ups aren't open y
 ## Your photo
 
 Save it as `site/ashley.jpg` (square, at least 400 by 400) and push. Until then, the page shows your initials.
+
+## Sharing the link
+
+`share.png` is set in the page's `og:image` and `og:url` tags with the full GitHub Pages address. If you move to your own domain, change those two addresses too. LinkedIn caches previews: after changing the picture, paste the link into its Post Inspector to refresh it.
 
 ## Your own domain
 

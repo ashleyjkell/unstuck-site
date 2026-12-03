@@ -8,6 +8,14 @@
 <meta property="og:title" content="Unstuck &amp; Unstoppable | You're wasted where you are">
 <meta property="og:description" content="From the service desk to building real AI automation. 12 weeks, one real build, a coach who started where you are. Pilot cohort now forming.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ashleyjkell.github.io/unstuck-site/">
+<meta property="og:image" content="https://ashleyjkell.github.io/unstuck-site/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're wasted where you are. A phone shows an urgent support ticket with a Send the reply button.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -110,6 +118,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   margin: 0 auto;
   position: relative;
   z-index: 2;
+}
+
+.hero-visual { display: none; }
+
+@media (min-width: 1024px) {
+  .hero-content {
+    max-width: 1120px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 80px;
+    align-items: center;
+  }
+  .hero-visual { display: block; color: #fff; }
+  .hero-visual .phone { zoom: 1.15; height: 440px; }
 }
 
 .hero-badge {
@@ -1161,7 +1183,8 @@ footer a:hover { color: #fff; }
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-content">
-    <div class="hero-badge">Pilot cohort · starts 8 February · 6 places</div>
+   <div class="hero-text">
+    <div class="hero-badge">Pilot · starts 8 Feb · 6 places</div>
     <h1 id="hero-title">You're wasted<br>where you <em>are.</em></h1>
     <p class="hero-sub">Let me prove it.</p>
     <p class="lead">A 12-week programme for service desk and support people who know they're capable of more. Learn to build real AI automation, the way engineers do, with a coach who started exactly where you are. No degree or coding experience needed.</p>
@@ -1182,6 +1205,30 @@ footer a:hover { color: #fff; }
     </div>
     <p class="hero-note" data-phase="open" hidden>A free 30-minute call. No pressure, just an honest chat about where you are and where you want to be.</p>
     <p class="hero-note hero-workshop" data-workshop data-phase="open" hidden>Or start smaller: <a href="#workshop">join the free 90-minute workshop</a> on <span data-workshop-day>Thursday 21 January</span>.</p>
+   </div>
+   <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="phone-time">08:47</div>
+        <div class="phone-date">Your next shift</div>
+        <div class="notif">
+          <div class="notif-head">
+            <span class="notif-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span>ntfy</span><span class="when">now</span>
+          </div>
+          <strong>Reply sent</strong>
+          <p>Thanks for letting us know. We're on it.</p>
+        </div>
+        <div class="notif">
+          <div class="notif-head">
+            <span class="notif-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
+            <span>ntfy</span><span class="when">1m ago</span>
+          </div>
+          <strong>URGENT: Floor 3 locked out</strong>
+          <p>Access, about 20 people. Reply drafted.</p>
+          <span class="notif-action">Send the reply</span>
+        </div>
+      </div>
+   </div>
   </div>
 </section>
 
@@ -1375,7 +1422,7 @@ footer a:hover { color: #fff; }
       <div class="timeline-item">
         <div class="timeline-dot" aria-hidden="true"><span>01</span></div>
         <div class="timeline-weeks">Weeks 1-3</div>
-        <h3>Mindset reset</h3>
+        <h3>Build first</h3>
         <p>Build first: your first working automation in week 1. Then saving your work like an engineer with Git, and learning with AI without letting it do your thinking. Along the way, your goals, your strengths and where automation fits in your world.</p>
       </div>
       <div class="timeline-item">
@@ -1492,10 +1539,6 @@ footer a:hover { color: #fff; }
           <p>Do the work for the first three weeks: come to the workshops (or catch the recordings) and hand in your project work each week. If it's not right for you, tell me before the week 4 workshop and I'll refund you in full.</p>
         </div>
       </div>
-      <a href="#interest" class="btn btn-primary" data-phase="waitlist">
-        Join the waitlist
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
       <p class="offer-small" data-phase="waitlist">Places open after the free workshop on <span data-workshop-day>Thursday 21 January</span>. Every place starts with a 30-minute discovery call, and everyone on the waitlist gets the booking link first, so you'll have first pick of times.</p>
       <a href="#" data-cal-link class="btn btn-primary" target="_blank" rel="noopener" data-phase="open" hidden>
         Book a discovery call
